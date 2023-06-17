@@ -20,11 +20,11 @@ Sample:
 
 ## Commit Pattern
 ```
-#<Issue Number>. <Issue Name>. <Short Description>
+[#<Issue Number>] <Issue Name>. <Short Description>
 
 <Description of Change>
 ```
 Sample:
-> #2. [NF] Create main window. Update color schema definition
+> [#2] [NF] Create main window. Update color schema definition
 >
 > Make palette responsive to the system configuration
