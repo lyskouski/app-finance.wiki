@@ -1,4 +1,4 @@
-## Naming Convention
+## Issue Naming Convention
 https://github.com/users/lyskouski/projects/2/views/1?layout=board
 
 [BP] - Build Process improvements (CI/CD Change)
