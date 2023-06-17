@@ -9,3 +9,15 @@ https://github.com/users/lyskouski/projects/2/views/1?layout=board
 [CI] - Critical Issue
 
 [BF] - Bug Fix
+
+
+Commit pattern:
+```
+#<Issue Number>. <Issue Name>. <Short Description>
+
+<Description of Change>
+```
+Sample:
+> #2. [NF] Create main window. Update color schema definition
+>
+> Make palette responsive to the system configuration
