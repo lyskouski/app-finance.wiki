@@ -11,7 +11,7 @@ https://github.com/users/lyskouski/projects/2/views/1?layout=board
 [BF] - Bug Fix
 
 
-== Commit pattern:
+**Commit pattern:**
 ```
 #<Issue Number>. <Issue Name>. <Short Description>
 
