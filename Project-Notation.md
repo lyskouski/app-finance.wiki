@@ -1,3 +1,4 @@
+## Naming Convention
 https://github.com/users/lyskouski/projects/2/views/1?layout=board
 
 [BP] - Build Process improvements (CI/CD Change)
@@ -10,8 +11,14 @@ https://github.com/users/lyskouski/projects/2/views/1?layout=board
 
 [BF] - Bug Fix
 
+## Branches Pattern
+```
+<Issue Type>-<Issue Number> 
+```
+Sample:
+> NF-2
 
-**Commit pattern:**
+## Commit Pattern
 ```
 #<Issue Number>. <Issue Name>. <Short Description>
 
