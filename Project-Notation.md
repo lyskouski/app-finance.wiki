@@ -7,6 +7,8 @@ https://github.com/users/lyskouski/projects/2/views/1?layout=board
 
 [CR] - Change Request
 
+[RF] - Refactoring
+
 [CI] - Critical Issue
 
 [BF] - Bug Fix
