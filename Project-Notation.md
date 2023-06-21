@@ -20,7 +20,7 @@ https://github.com/users/lyskouski/projects/2/views/1?layout=board
 Sample:
 > NF-2
 
-## Commit Pattern
+## Commits Pattern
 ```
 [#<Issue Number>] <Issue Name>. <Short Description>
 
