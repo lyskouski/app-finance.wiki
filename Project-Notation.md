@@ -13,6 +13,8 @@ https://github.com/users/lyskouski/projects/2/views/1?layout=board
 
 [BF] - Bug Fix
 
+[REF-{number}] - Depends on implementation from the ticket {number}
+
 ## Branches Pattern
 ```
 <Issue Type>-<Issue Number> 
