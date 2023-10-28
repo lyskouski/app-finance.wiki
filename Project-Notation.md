@@ -33,7 +33,7 @@ Sample:
 >
 > Make palette responsive to the system configuration
 
-### Commits Summary Pattern [by Joel Parker Henderson](https://github.com/joelparkerhenderson/git-commit-message#summary-keywords)
+### Commits Summary Pattern [[by Joel Parker Henderson]](https://github.com/joelparkerhenderson/git-commit-message#summary-keywords)
 
 Recommended a format in present tense by using active voice with an initial word as:
 - Add: Create a capability e.g. feature, test, dependency.
