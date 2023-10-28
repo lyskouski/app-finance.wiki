@@ -32,3 +32,6 @@ Sample:
 > [#2] [NF] Create main window. Update color schema definition
 >
 > Make palette responsive to the system configuration
+
+### Commits Comment Patterns
+[Summary keywords](https://github.com/joelparkerhenderson/git-commit-message#summary-keywords)
