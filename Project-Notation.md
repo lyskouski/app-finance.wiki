@@ -15,6 +15,8 @@ https://github.com/users/lyskouski/projects/2/views/1?layout=board
 
 [DC] - Documentation Change
 
+[AD] - Architecture Description Records [1](https://docs.aws.amazon.com/prescriptive-guidance/latest/architectural-decision-records/adr-process.html)
+
 [REF-{number}] - Depends on implementation from the ticket {number}
 
 ## Branches Pattern
